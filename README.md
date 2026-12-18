@@ -69,7 +69,7 @@ El punto de equilibrio es **p = 12.000 / 52.500 ≈ 0,2286**. El criterio de dec
 ## Estructura del repositorio
 
 ```
-redpura-churn-prediction/
+Proyecto-RedPura/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/        # Notebook de análisis y modelado
